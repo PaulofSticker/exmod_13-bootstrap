@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiu-Jitsu - Arte Suave</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            width: 100%;
+        }
+        
+        .card {
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">🥋 Jiu-Jitsu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#carousel">Galeria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#benefits">Benefícios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 mb-4">A Arte Suave do Jiu-Jitsu</h1>
+            <p class="lead">Descubra a filosofia, técnica e benefícios desta arte marcial milenar</p>
+        </div>
+    </section>
+
+    <section id="carousel" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">Galeria de Jiu-Jitsu</h2>
+            <div id="jiujitsuCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#jiujitsuCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#jiujitsuCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#jiujitsuCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imagens/jiujitsu1.jpg" class="d-block w-100" alt="Treino de Jiu-Jitsu">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Treino Intenso</h5>
+                            <p>Desenvolvimento de técnicas e condicionamento físico</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/jiujitsu2.jpg" class="d-block w-100" alt="Competição de Jiu-Jitsu">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Competição</h5>
+                            <p>Testando habilidades em campeonatos</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/jiujitsu3.jpg" class="d-block w-100" alt="Filosofia do Jiu-Jitsu">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Filosofia</h5>
+                            <p>Mente e corpo em harmonia</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#jiujitsuCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#jiujitsuCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Benefícios do Jiu-Jitsu</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🧠 Desenvolvimento Mental</h5>
+                            <p class="card-text">O Jiu-Jitsu é conhecido como "xadrez físico", desenvolvendo raciocínio estratégico, concentração e tomada de decisões sob pressão. Cada movimento requer análise e adaptação constante.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">💪 Condicionamento Físico</h5>
+                            <p class="card-text">Melhora significativa da força, flexibilidade, coordenação e resistência cardiovascular. O treino trabalha todos os grupos musculares de forma funcional e natural.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🛡️ Autodefesa</h5>
+                            <p class="card-text">Técnicas eficazes para situações reais de defesa pessoal, com foco em neutralizar oponentes maiores através de alavancas e técnicas de solo.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🧘 Disciplina e Foco</h5>
+                            <p class="card-text">Desenvolve autodisciplina, paciência e controle emocional. A prática regular ensina a manter a calma em situações de estresse e pressão.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🤝 Comunidade</h5>
+                            <p class="card-text">Faz parte de uma comunidade global unida pelos valores de respeito, humildade e crescimento mútuo. Amizades duradouras são formadas no tatame.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">⚖️ Equilíbrio Vida</h5>
+                            <p class="card-text">Promove equilíbrio entre mente e corpo, reduzindo stress e ansiedade. A prática regular melhora a qualidade do sono e bem-estar geral.</p>
+                            <a href="#" class="btn btn-primary">Saiba Mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Jiu-Jitsu - Arte Suave</h5>
+                    <p>Transformando vidas através da arte marcial mais eficiente do mundo.</p>
+                </div>
+                <div class="col-md-6">
+                    <h5>Contato</h5>
+                    <p>Email: contato@jiujitsu.com<br>
+                    Telefone: (11) 99999-9999</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2024 Jiu-Jitsu Arte Suave. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
